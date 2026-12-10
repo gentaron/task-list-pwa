@@ -1,23 +1,17 @@
-# first-app
+# タスク一覧アプリケーション
 
-> A CSS project by gentaron
+## 対象
 
-## Overview
+タスクを入力して一覧表示する静的なウェブアプリケーションです。ウェブアプリ マニフェストを同梱します。
 
-This is a CSS project. Please see the source code for details.
+## ローカル確認
 
-## Tech Stack
-
-- Language: CSS, HTML, JavaScript
-- Architecture: flat
-
-## Getting Started
-
-```bash
-git clone https://github.com/gentaron/first-app.git
-cd first-app
+```sh
+python3 -m http.server 8000
 ```
 
-## License
+`http://localhost:8000/index.html` を開きます。
 
-MIT
+## ライセンス
+
+[MIT ライセンス](LICENSE)を参照してください。
